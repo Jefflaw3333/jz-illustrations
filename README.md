@@ -64,45 +64,29 @@ Use $jz-illustrations 为呢篇文章规划 5 张正文配图。
 - 只让按认知锚点选中的人物参与核心动作；
 - 怪诞、有创意、清爽，但不幼稚、不卖萌。
 
-## 示例效果
+## 最新角色与视觉预览
 
-### 两个断点
+本版本使用 JEFF 与 zita 彩色 Q 版双主角。以下是 Skill 实际加载的身份参考图，而不是原项目的黑色小人。
 
-![两个断点](examples/images/01-two-breakpoints.png)
+| JEFF | zita |
+| --- | --- |
+| <img src="jz-illustrations/assets/characters/jeff/jeff-identity.png" width="280" alt="JEFF 新版身份参考" /> | <img src="jz-illustrations/assets/characters/zita/zita-identity.png" width="280" alt="zita 新版身份参考" /> |
 
-### 按目的分拣
+### 动作参考
 
-![按目的分拣](examples/images/02-sort-by-purpose.png)
+| JEFF 操作 | zita 观察 |
+| --- | --- |
+| <img src="jz-illustrations/assets/characters/jeff/jeff-action-operate.png" width="260" alt="JEFF 操作参考" /> | <img src="jz-illustrations/assets/characters/zita/zita-action-observe.png" width="260" alt="zita 观察参考" /> |
 
-### 一鱼多吃
+以上参考用于保持人物身份、配色与服装，不是正文配图的固定构图。正文每张图仍需依据文章重新设计隐喻。
 
-![一鱼多吃](examples/images/03-one-fish-many-uses.png)
+### 原项目环境风格校准（历史素材）
 
-### 承接路径
-
-![承接路径](examples/images/04-handoff-path.png)
-
-### 信息井
-
-![信息井](examples/images/05-information-well.png)
-
-### 想法压机
-
-![想法压机](examples/images/06-idea-press.png)
-
-### 内容发酵
-
-![内容发酵](examples/images/07-content-fermentation.png)
-
-### 信任桥
-
-![信任桥](examples/images/08-trust-bridge.png)
-
-这些图片是原项目留下的环境风格校准样例，不是人物身份或构图模板。使用时应从当前文章重新发明隐喻，不要照抄旧案例的物件和构图。
+[查看原项目示例图片](examples/images/)。这些历史图片中的黑色小人**不属于 JZ 新版角色系统**，仅用于参考白底、线条密度、留白和点缀色，不得作为人物身份或构图模板。
 
 ## 安装
 
-把仓库内的 `jz-illustrations/` 子目录复制到 Codex skills 目录：
+从仓库下载或克隆后，把仓库内的 `jz-illustrations/` 子目录复制到 Codex skills 目录：
 
 ```bash
 mkdir -p "${CODEX_HOME:-$HOME/.codex}/skills"
